@@ -1,0 +1,8 @@
+Welcome to the memce2-mikon wiki!
+
+ini link-link yang berguna buat ngoding mikon:
+<br>
+1. <a href="http://stm32f4-discovery.com">stm32f4 discovery by Tilen Majerle</a><br>
+2. <a href="http://techwithdave.blogspot.com/2013/04/hello-world-tutorial-for-stm-discovery.html">Tech With Dave - buat awal-awal ngoding dan pengaturan semihosting</a><br>
+3. <a href="http://www.olliw.eu/2013/stm32-this-and-that/">STM32 this and that - a nearly complete guide</a><br>
+4. Ini juga bagus: <a href="http://patrickleyman.be/blog/stm32f407-tutorial-with-coocox/">patickleyman</a><br>
