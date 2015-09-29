@@ -6,4 +6,5 @@ ini link-link yang berguna buat ngoding mikon:
 2. <a href="http://techwithdave.blogspot.com/2013/04/hello-world-tutorial-for-stm-discovery.html">Tech With Dave - buat awal-awal ngoding dan pengaturan semihosting</a><br>
 3. <a href="http://www.olliw.eu/2013/stm32-this-and-that/">STM32 this and that - a nearly complete guide</a><br>
 4. Ini juga bagus: <a href="http://patrickleyman.be/blog/stm32f407-tutorial-with-coocox/">patickleyman</a><br>
-5. <a href="http://www.embedds.com/arm-cortex-tutorials/">ARM Cortex Tutorials - embedds</a>
+5. <a href="http://www.embedds.com/arm-cortex-tutorials/">ARM Cortex Tutorials - embedds</a><br>
+6. <a href="https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/Programming-an-STM32F103XXX-with-a-generic-%22ST-Link-V2%22-programmer-from-Linux">Colokan STM ke st-link dll</a>
