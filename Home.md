@@ -8,4 +8,5 @@ ini link-link yang berguna buat ngoding mikon:
 4. Ini juga bagus: <a href="http://patrickleyman.be/blog/stm32f407-tutorial-with-coocox/">patickleyman</a><br>
 5. <a href="http://www.embedds.com/arm-cortex-tutorials/">ARM Cortex Tutorials - embedds</a><br>
 6. <a href="https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/Programming-an-STM32F103XXX-with-a-generic-%22ST-Link-V2%22-programmer-from-Linux">Colokan STM ke st-link dll</a><br>
-7. <a href="https://www.facebook.com/notes/indoware-elektronik/uji-board-sim900-a-sim900a-gsm-gprs-mini-modul/878173632201920">SIM900A</a>
+7. <a href="https://www.facebook.com/notes/indoware-elektronik/uji-board-sim900-a-sim900a-gsm-gprs-mini-modul/878173632201920">SIM900A</a><br>
+8. <a href="http://tronixstuff.com/2014/01/08/tutorial-arduino-and-sim900-gsm-modules/">Panduan SIM900A (tapi pake arduino) - PART 1</a><br>
