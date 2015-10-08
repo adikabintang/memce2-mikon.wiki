@@ -12,3 +12,6 @@ ini link-link yang berguna buat ngoding mikon:
 8. <a href="http://tronixstuff.com/2014/01/08/tutorial-arduino-and-sim900-gsm-modules/">Panduan SIM900A (tapi pake arduino) - PART 1</a><br>
 9. <a href="http://www.seeedstudio.com/wiki/GPRS_Shield_V1.0#A_Simple_Source_Code_Examples">Panduan SIM900A (tapi pake arduino) - PART 2</a><br>
 10. <a href="http://www.diller-technologies.de/stm32.html">Tutorial STM32F1 Diller Technologies (bahasa Jerman)</a><br>
+
+<h2>The Low-Cost Automatic Weather Station</h2>
+![Desain](https://github.com/adikabintang/memce2-mikon/raw/master/desain.png)
