@@ -15,3 +15,8 @@ ini link-link yang berguna buat ngoding mikon:
 
 <h2>The Low-Cost Automatic Weather Station</h2>
 ![Desain](https://github.com/adikabintang/memce2-mikon/raw/master/desain.png)
+
+Where to buy the parts:
+STM32F1 Mini (STM32F103C8) -> <a href="http://brontoseno.com/">Andra Risciawan - Brontoseno</a><br>
+ST-Link v2 -> <a href="https://www.tokopedia.com/sadewa-elc/mini-st-link-v2">Sadewa Electronics</a><br>
+LiPo Rider Pro + Solar Panel 0.5W -> <a href="http://www.geraicerdas.com/">Gerai Cerdas</a>
